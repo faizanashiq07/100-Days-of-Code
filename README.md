@@ -1,17 +1,17 @@
 
-# 100 Days of Code 🚀
+# 🚀 100 Days of Code
 
-My journey through the **Unstop 100 Days of Code Challenge**.
+Welcome to my coding journey!
 
-This repository documents my daily coding practice, problem-solving approaches, and progress as I work towards becoming a better programmer.
+I'm participating in the **Unstop 100 Days of Code Challenge** to improve my programming skills, strengthen my problem-solving abilities, and build consistency through daily coding practice.
 
 ## 🎯 Goals
 
-- Improve problem-solving skills.
-- Strengthen programming fundamentals.
-- Practise writing clean and efficient code.
-- Learn new concepts through daily challenges.
-- Maintain consistency for 100 days.
+- Develop strong problem-solving skills.
+- Improve programming fundamentals.
+- Practise writing efficient code.
+- Explore different programming concepts.
+- Stay consistent for 100 days.
 
 ## 💻 Languages
 
@@ -21,14 +21,20 @@ This repository documents my daily coding practice, problem-solving approaches, 
 
 | Day | Problems Solved | Status |
 |---|---|---|
-| Day 01 | Chessboard Colour | Completed |
+| Day 01 | 1 | Completed |
 | Day 02 | Upcoming | Pending |
 | Day 03 | Upcoming | Pending |
+| ... | ... | ... |
+| Day 100 | Upcoming | Pending |
 
 ## 📂 Repository Structure
 
-Each day contains individual solutions and README files documenting the problem statement, approach, concepts learned, and complexity analysis.
+Each day has its own folder containing individual coding solutions and README files documenting the problem statements, approaches, and concepts learned.
+
+## 🌱 My Commitment
+
+100 days of learning, practising, making mistakes, and improving one problem at a time.
 
 ---
 
-**100 Days. Consistent Learning. Continuous Improvement.**
+**Consistency over perfection.**
